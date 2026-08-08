@@ -1,0 +1,12 @@
+{
+  "name": "family-genealogy",
+  "version": "1.0.0",
+  "description": "Family genealogy research app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
